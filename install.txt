@@ -1,0 +1,10 @@
+pip install playsound
+pip install emotion_recognition
+pip install "pillow<7"
+pip install PyEmotion
+
+pip install keras==2.3.1
+
+Tensorflow===2.2.0
+
+pip install --upgrade tensorflow
